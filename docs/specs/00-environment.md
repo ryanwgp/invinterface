@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | DRAFT, pending spike (D2) |
+| Status | **Approved** (owner sign-off 2026-11-30) |
 | Date | 2026-11-30 |
 | Decision record | [ADR-0001](../adr/0001-dev-environment.md): native local first, dev container as fallback |
 
@@ -44,7 +44,7 @@
 ```
 
 Note: Windows long-path support is off on this machine. Keep the repo and `.venv` at short paths (e.g. `Documents\GitHub\invinterface`).
-- [ ] **Gate:** owner sign-off → Phase 1 (high-level requirements)
+- [x] **Gate:** owner sign-off → Phase 1 (high-level requirements), 2026-11-30
 
 ## Files in this phase
 
