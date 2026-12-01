@@ -29,10 +29,10 @@
 
 - [x] D1 decided
 - [x] Native ARM64 Python installed (3.13.17, 2026-11-30)
-- [ ] Phase 0 files in the clone, committed and pushed via GitHub Desktop
+- [x] Phase 0 files in the clone, committed and pushed (dc8b660)
 - [x] Virtual environment created, dependencies installed from prebuilt wheels only (ENV-3)
 - [x] `python scripts/spike_env.py` passes (ENV-4) and D2 recorded
-- [ ] `pytest` passes locally (done: 2 passed) and CI is green (ENV-6)
+- [x] `pytest` passes locally (2 passed) and CI is green (ENV-6, run 46557841590)
 
 ### Spike result (2026-11-30)
 
