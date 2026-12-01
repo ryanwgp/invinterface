@@ -1,0 +1,5 @@
+# Provisional (Phase 0 spike only). The real dependency list is set in the technical design (Phase 4).
+numpy>=2.0
+pandas>=2.2
+yfinance>=0.2.40
+pytest>=8.0
