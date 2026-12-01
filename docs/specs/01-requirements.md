@@ -132,8 +132,8 @@ If this works and the numbers look right against Vanguard's own reported figures
 
 | ID | Requirement |
 |---|---|
-| NFR-1 | Private repo. Never commit credentials, tokens, full account numbers, exports, or any real financial data. |
-| NFR-2 | Test fixtures are synthetic. |
+| NFR-1 | Private repo. **Never commit high-risk secrets:** passwords, API keys/tokens, SSNs/tax IDs, or full account numbers. Other financial data (balances, transactions, holdings) is acceptable in the private repo when useful. (Owner decision 2026-11-30.) |
+| NFR-2 | Test fixtures may be synthetic or derived from real exports, provided they contain no NFR-1 high-risk items. |
 | NFR-3 | Runs locally; only ticker symbols leave the machine. |
 | NFR-4 | Return math is independent of UI and import code, so it can be tested alone. |
 | NFR-5 | Importer and price source sit behind interfaces so adding an institution or swapping a price source doesn't touch the returns code. |
